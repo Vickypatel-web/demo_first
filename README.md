@@ -1,4 +1,4 @@
 # demo_first
 this is my first repo . 
 </br>
-Author : Vicky
+Author : Vicky  Patel
